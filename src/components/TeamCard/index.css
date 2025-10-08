@@ -1,0 +1,53 @@
+.link-item {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+.ipl-card-item-container {
+  background-color: #ffffff33;
+  border: 1px solid #ffffff;
+  border-radius: 10px;
+  padding: 10px;
+  margin-right: 20px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  min-height: 100px;
+  width: 45%;
+}
+
+@media screen and (min-width: 768px) {
+  .ipl-card-item-container {
+    min-height: 150px;
+    padding: 20px 30px 20px 30px;
+  }
+}
+
+.team-image {
+  width: 50px;
+  height: 50px;
+}
+
+@media screen and (min-width: 768px) {
+  .team-image {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+.ipl-team-name {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 15px;
+  font-weight: 500;
+  margin-left: 10px;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .ipl-team-name {
+    font-size: 25px;
+    margin-left: 30px;
+  }
+}
